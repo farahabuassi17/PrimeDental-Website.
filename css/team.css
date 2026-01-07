@@ -6,13 +6,6 @@
 body {
   background: #f3f4fb;
   font-family: "Poppins", Arial;
-  opacity: 0;
-  transform: translateY(10px);
-  transition: 0.5s ease;
-}
-body.loaded {
-  opacity: 1;
-  transform: translateY(0);
 }
 .btn {
   background: linear-gradient(135deg, #6b63ff, #4b3df2);
